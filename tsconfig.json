@@ -8,6 +8,12 @@
     },
     {
       "path": "./apps/lg-chatbot"
+    },
+    {
+      "path": "./apps/lg-cli-e2e"
+    },
+    {
+      "path": "./apps/lg-cli"
     }
   ]
 }
